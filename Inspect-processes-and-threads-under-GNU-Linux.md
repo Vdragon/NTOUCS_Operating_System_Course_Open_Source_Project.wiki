@@ -1,3 +1,7 @@
+## License
+Creative Commons BY-SA 3.0+
+
+----------------------------------
 於 GNU/Linux 作業系統底下可以用 pstree(1) 與 htop(1) 兩命令列介面工具觀察 processes 與其產生的 threads。
 
 htop 為一個互動式的 process 觀測器（相對於傳統的 top 命令），同 Microsoft Windows 平台的「工作管理員」工具一樣可以察看、停止或強行中止目前運行的 process  
